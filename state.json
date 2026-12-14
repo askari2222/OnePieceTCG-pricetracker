@@ -1,8 +1,8 @@
 {
   "ST21-001|tcgplayer": {
-    "price": 28.5,
+    "price": 30.01,
     "currency": "USD",
-    "updated": 1797206668
+    "updated": 1797259529
   },
   "ST15-005|snkrdunk": {
     "price": 178.0,
@@ -10,14 +10,14 @@
     "updated": 1792588030
   },
   "P-043|snkrdunk": {
-    "price": 66.0,
+    "price": 72.0,
     "currency": "JPY",
-    "updated": 1797206677
+    "updated": 1797259537
   },
   "ST31-004|snkrdunk": {
     "price": 56.0,
     "currency": "JPY",
-    "updated": 1797206681
+    "updated": 1797259544
   },
   "EB03-053|snkrdunk": {
     "price": 668.0,
@@ -37,12 +37,12 @@
   "OP06-101|snkrdunk": {
     "price": 58.0,
     "currency": "JPY",
-    "updated": 1797206697
+    "updated": 1797259559
   },
   "ST21-001|snkrdunk": {
     "price": 66.0,
     "currency": "JPY",
-    "updated": 1797206665
+    "updated": 1797259524
   },
   "ST30-001|snkrdunk": {
     "price": 21.0,
